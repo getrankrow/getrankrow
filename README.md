@@ -1,16 +1,26 @@
-## Hi there 👋
+# RankRow
 
-<!--
-**getrankrow/getrankrow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Guest posting and link building that ranks.**
 
-Here are some ideas to get you started:
+RankRow is an SEO agency that helps businesses and agencies grow their search
+visibility through guest posting and link insertion on real, traffic-checked
+websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we do
+
+- Guest posting
+- Link insertion
+- Keyword research
+- Competitor keyword gap reports
+- SEO content briefs
+- Content writing
+- Email marketing
+- Social media management
+- White-label SEO for agencies
+
+## Find us
+
+- Website: https://www.getrankrow.agency
+- Email: contact@getrankrow.agency
+- X: https://x.com/getrankrow
+- Pinterest: https://www.pinterest.com/getrankrow/
